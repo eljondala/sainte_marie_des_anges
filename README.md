@@ -37,7 +37,7 @@ Les textes historiques, coordonnées, effectifs et descriptions de mission prés
 - les projets actifs et leurs descriptions ;
 - les actualités et communiqués datés ;
 - les fichiers des livres, statuts, circulaires, décrets et publications ;
-- les coordonnées officielles des offices, les comptes sociaux et les données bancaires éventuelles destinées aux dons.
+- les coordonnées officielles des commissions, les comptes sociaux et les données bancaires éventuelles destinées aux dons.
 
 Le formulaire de contact prépare un courriel dans l’application de messagerie de la personne qui visite le site ; il ne transmet ni ne stocke les données sur un serveur. Le lien de don ouvre un courriel à la Curie : aucun paiement en ligne n’est configuré. L’annuaire, les formulaires de demande et la bibliothèque de téléchargement ne sont pas activés tant que leurs contenus et leurs modalités de protection ne sont pas définis.
 

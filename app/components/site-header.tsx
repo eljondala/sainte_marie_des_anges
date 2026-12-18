@@ -53,7 +53,7 @@ const navigation: NavItem[] = [
           title: "NOS ENGAGEMENTS",
           links: [
             { label: "Projets de la Province", href: "#projets" },
-            { label: "Œuvres et services", href: "#offices" },
+            { label: "Œuvres et services", href: "#commissions" },
           ],
         },
       ],
@@ -65,12 +65,12 @@ const navigation: NavItem[] = [
       [
         {
           title: "GOUVERNEMENT PROVINCIAL",
-          links: [{ label: "Définitoire provincial", href: "#offices" }],
+          links: [{ label: "Définitoire provincial", href: "#commissions" }],
         },
         {
-          title: "OFFICES ET SECRÉTARIATS",
+          title: "COMMISSION ET SECRÉTARIAT",
           links: [
-            { label: "Offices provinciaux", href: "#offices" },
+            { label: "Commissions provinciales", href: "#commissions" },
             { label: "Contacter la Curie", href: "#contact" },
           ],
         },

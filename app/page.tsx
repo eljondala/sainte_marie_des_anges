@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import ContactForm from "./components/contact-form";
 
-const offices = [
+const commissions = [
   {
     number: "01",
     title: "Secrétariat provincial",
@@ -414,30 +414,30 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="offices" className="bg-paper px-5 py-16 sm:px-8 sm:py-24">
+      <section id="commissions" className="bg-paper px-5 py-16 sm:px-8 sm:py-24">
         <div className="mx-auto max-w-6xl">
           <SectionHeading
             eyebrow="Curie et organisation"
             title="Définitoire provincial"
-            description="Les offices provinciaux accompagnent les frères et les œuvres dans leurs missions respectives."
+            description="Les commissions provinciales accompagnent les frères et les œuvres dans leurs missions respectives."
           />
           <h3 className="mt-10 font-serif text-2xl text-burgundy">
-            Offices et secrétariats
+            Commission et secrétariat
           </h3>
           <div className="mt-4 grid gap-x-8 md:grid-cols-2 lg:grid-cols-3">
-            {offices.map((office) => (
+            {commissions.map((commission) => (
               <article
-                key={office.number}
+                key={commission.number}
                 className="border-t border-burgundy/20 py-6"
               >
                 <p className="text-xs font-semibold tracking-[0.14em] text-blue">
-                  {office.number}
+                  {commission.number}
                 </p>
                 <h3 className="mt-3 font-serif text-xl leading-snug text-burgundy">
-                  {office.title}
+                  {commission.title}
                 </h3>
                 <p className="mt-2 text-sm leading-6 text-ink/70">
-                  {office.description}
+                  {commission.description}
                 </p>
               </article>
             ))}
