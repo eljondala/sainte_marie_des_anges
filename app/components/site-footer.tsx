@@ -38,7 +38,7 @@ export default function SiteFooter() {
           </div>
           <div aria-label="Réseaux sociaux" className="mt-5 flex items-center gap-4">
             <Link
-              href="https://facebook.com"
+              href="https://web.facebook.com/?_rdc=1&_rdr#"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Facebook"
@@ -47,7 +47,7 @@ export default function SiteFooter() {
               <FaFacebookF size={20} aria-hidden="true" />
             </Link>
             <Link
-              href="https://instagram.com"
+              href="https://www.instagram.com/?hl=fr#reactivated"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
@@ -65,7 +65,7 @@ export default function SiteFooter() {
               <FaYoutube size={22} aria-hidden="true" />
             </Link>
             <Link
-              href="https://www.tiktok.com/"
+              href="https://www.tiktok.com/explore?lang=fr"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="TikTok"
