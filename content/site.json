@@ -1,0 +1,216 @@
+{
+  "metadata": {
+    "title": "Province Sainte Marie des Anges | OFM RDC",
+    "description": "Site officiel de la Province Sainte Marie des Anges des Frères Mineurs en République Démocratique du Congo.",
+    "motto": "Fraternité, simplicité et service, à la suite de saint François d’Assise."
+  },
+  "brand": {
+    "name": "Province Sainte Marie",
+    "subtitle": "des Anges · OFM RDC",
+    "logo": "/logo-smardc-couleur.png",
+    "logoAlt": "Logo couleur de la Province Sainte Marie des Anges",
+    "topline": "Province des Frères Mineurs · RDC",
+    "contactButton": "Contacts"
+  },
+  "navigation": [
+    {
+      "label": "Province",
+      "columns": {
+        "left": [
+          {
+            "title": "LA PROVINCE",
+            "links": [
+              { "label": "Présentation", "href": "#a-propos" },
+              { "label": "Notre histoire et notre mission", "href": "#a-propos" }
+            ]
+          },
+          {
+            "title": "VIE FRANCISCAINE",
+            "links": [{ "label": "Fraternités", "href": "#presence" }]
+          }
+        ],
+        "right": [
+          {
+            "title": "NOTRE CHARISME",
+            "links": [
+              { "label": "La spiritualité franciscaine", "href": "#vocations" },
+              { "label": "Mission et évangélisation", "href": "#projets" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Présence",
+      "columns": {
+        "left": [
+          {
+            "title": "OÙ NOUS SOMMES",
+            "links": [
+              { "label": "Nos fraternités", "href": "#presence" },
+              { "label": "Paroisses et diocèses", "href": "#presence" }
+            ]
+          }
+        ],
+        "right": [
+          {
+            "title": "NOS ENGAGEMENTS",
+            "links": [
+              { "label": "Projets de la Province", "href": "#projets" },
+              { "label": "Œuvres et services", "href": "#commissions" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Curie",
+      "columns": {
+        "left": [
+          {
+            "title": "GOUVERNEMENT PROVINCIAL",
+            "links": [{ "label": "Définitoire provincial", "href": "#commissions" }]
+          },
+          {
+            "title": "COMMISSION ET SECRÉTARIAT",
+            "links": [
+              { "label": "Commissions provinciales", "href": "#commissions" },
+              { "label": "Contacter la Curie", "href": "#contact" }
+            ]
+          }
+        ],
+        "right": [
+          {
+            "title": "FORMATION",
+            "links": [
+              { "label": "Formation initiale et études", "href": "#formation" },
+              { "label": "Formation permanente", "href": "#formation" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Documents",
+      "columns": {
+        "left": [
+          {
+            "title": "DOCUMENTS DE LA PROVINCE",
+            "links": [
+              { "label": "Livres des Frères et statuts", "href": "#documents" },
+              { "label": "Lettres circulaires et décrets", "href": "#documents" }
+            ]
+          },
+          {
+            "title": "PUBLICATIONS",
+            "links": [
+              { "label": "Ngumu Yetu", "href": "#documents" },
+              { "label": "Publications d’anniversaire", "href": "#documents" }
+            ]
+          }
+        ],
+        "right": [
+          {
+            "title": "RESSOURCES FRANCISCAINES",
+            "links": [{ "label": "Publications franciscaines", "href": "#documents" }]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Actualités",
+      "columns": {
+        "left": [
+          {
+            "title": "ACTUALITÉS DE LA PROVINCE",
+            "links": [{ "label": "Nouvelles et événements", "href": "/actualites" }]
+          },
+          {
+            "title": "COMMUNIQUÉS",
+            "links": [{ "label": "Communiqués provinciaux", "href": "/actualites" }]
+          }
+        ],
+        "right": [
+          {
+            "title": "VIE DE LA PROVINCE",
+            "links": [
+              { "label": "Projets en cours", "href": "#projets" },
+              { "label": "Présence franciscaine", "href": "#presence" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Vocations",
+      "columns": {
+        "left": [
+          {
+            "title": "DISCERNER SA VOCATION",
+            "links": [
+              { "label": "Le charisme franciscain", "href": "#vocations" },
+              { "label": "Le parcours vocationnel", "href": "#vocations" }
+            ]
+          }
+        ],
+        "right": [
+          {
+            "title": "PRENDRE CONTACT",
+            "links": [
+              { "label": "Contacter la Province", "href": "#contact" },
+              { "label": "Formation franciscaine", "href": "#formation" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Dons",
+      "columns": {
+        "left": [
+          {
+            "title": "SOUTENIR LA MISSION",
+            "links": [
+              { "label": "Soutenir la Province", "href": "/dons" },
+              { "label": "Faire un don", "href": "/dons" }
+            ]
+          }
+        ],
+        "right": [
+          {
+            "title": "EN SAVOIR PLUS",
+            "links": [
+              { "label": "Nos projets", "href": "#projets" },
+              { "label": "Contacter la Curie", "href": "#contact" }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "footer": {
+    "province": "Province Sainte Marie",
+    "subtitle": "des Anges · OFM RDC",
+    "motto": "Fraternité, simplicité et service, à la suite de saint François d’Assise.",
+    "curiaTitle": "Curie provinciale",
+    "address": [
+      "48 Avenue Dilunga",
+      "Quartier Kansele, Commune de la Muya",
+      "Mbujimayi, République Démocratique du Congo"
+    ],
+    "contactTitle": "Nous joindre",
+    "email": "ofmsmasepro@gmail.com",
+    "phone": "+243 895 777 619",
+    "social": {
+      "facebook": "https://web.facebook.com/?_rdc=1&_rdr#",
+      "instagram": "https://www.instagram.com/?hl=fr#reactivated",
+      "youtube": "https://youtube.com",
+      "tiktok": "https://www.tiktok.com/explore?lang=fr",
+      "x": "https://x.com/",
+      "whatsapp": "https://wa.me/243895777619",
+      "website": "https://www.smardc.org/"
+    },
+    "websiteLabel": "Site officiel smardc.org",
+    "copyright": "Province Sainte Marie des Anges · Frères Mineurs en RDC"
+  }
+}

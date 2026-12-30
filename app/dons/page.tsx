@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import content from "../../content/dons.json";
+import siteContent from "../../content/site.json";
 
 export const metadata: Metadata = {
-  title: "Faire un don | Province Sainte Marie des Anges",
-  description:
-    "Soutenez la mission de la Province Sainte Marie des Anges et consultez les informations bancaires pour les dons.",
+  title: content.metadata.title,
+  description: content.metadata.description,
   alternates: {
     canonical: "/dons",
   },
@@ -16,15 +17,13 @@ export default function DonationsPage() {
       <section className="bg-cream px-5 py-16 sm:px-8 sm:py-24">
         <div className="mx-auto max-w-6xl">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-blue">
-            Ensemble, servir
+            {content.hero.eyebrow}
           </p>
           <h1 className="mt-4 max-w-3xl font-serif text-4xl leading-tight text-burgundy sm:text-6xl">
-            Soutenir la mission de la Province
+            {content.hero.title}
           </h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-ink/75">
-            Votre soutien contribue à la formation des jeunes frères, à
-            l’éducation, aux soins de santé et aux initiatives au service des
-            communautés.
+            {content.hero.description}
           </p>
         </div>
       </section>
@@ -34,117 +33,113 @@ export default function DonationsPage() {
           <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr]">
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-blue">
-                Soutien aux projets
+                {content.project.eyebrow}
               </p>
               <h2 className="mt-3 font-serif text-3xl text-burgundy">
-                Informations pour les dons
+                {content.project.title}
               </h2>
               <p className="mt-5 leading-7 text-ink/75">
-                Numéro de projet : <strong>GSFM 28-26</strong>
+                {content.project.numberLabel} <strong>{content.project.number}</strong>
               </p>
               <p className="mt-4 leading-7 text-ink/75">
-                Pour ce projet, veuillez remplir le formulaire au format Word
-                et l’envoyer par courriel à{" "}
+                {content.project.formInstruction}{" "}
                 <Link
-                  href="mailto:projects@franciscanmissions.org"
+                  href={`mailto:${content.project.email}`}
                   className="font-semibold text-blue underline underline-offset-4"
                 >
-                  projects@franciscanmissions.org
+                  {content.project.email}
                 </Link>
                 .
               </p>
               <p className="mt-4 text-sm leading-6 text-ink/70">
-                Personne de contact : Fr. Nicodème Muambata, OFM
+                {content.project.contact}
               </p>
               <p className="mt-6 border-l-2 border-[#b58a58] pl-4 text-sm leading-6 text-ink/70">
-                Aucun paiement en ligne n’est configuré sur ce site. Pour toute
-                question concernant un don, veuillez contacter la Curie.
+                {content.project.notice}
               </p>
               <Link
-                href="mailto:ofmsmasepro@gmail.com?subject=Soutenir%20la%20mission%20de%20la%20Province"
+                href={`mailto:${siteContent.footer.email}?subject=${encodeURIComponent(content.hero.title)}`}
                 className="mt-6 inline-flex min-h-12 items-center justify-center rounded-sm bg-blue px-6 font-semibold text-white transition-colors hover:bg-blue-deep"
               >
-                Contacter la Curie
+                {content.project.contactButton}
               </Link>
             </div>
 
             <div className="rounded-sm border border-burgundy/10 bg-cream p-6 sm:p-8">
               <h2 className="font-serif text-2xl text-burgundy">
-                Coordonnées bancaires
+                {content.bank.title}
               </h2>
               <dl className="mt-6 grid content-start gap-x-6 gap-y-5 sm:grid-cols-2">
                 <div>
                   <dt className="text-xs font-semibold uppercase tracking-wide text-ink/55">
-                    Banque
+                    {content.bank.bankLabel}
                   </dt>
                   <dd className="mt-1 text-sm leading-6 text-ink">
-                    RAWBANK (Agence de Mbujimayi)
+                    {content.bank.bank}
                   </dd>
                 </div>
                 <div>
                   <dt className="text-xs font-semibold uppercase tracking-wide text-ink/55">
-                    Titulaire du compte
+                    {content.bank.holderLabel}
                   </dt>
                   <dd className="mt-1 text-sm leading-6 text-ink">
-                    FRÈRES MINEURS SAINTE MARIE DES ANGES
+                    {content.bank.holder}
                   </dd>
                 </div>
                 <div>
                   <dt className="text-xs font-semibold uppercase tracking-wide text-ink/55">
-                    Numéro de compte
+                    {content.bank.accountLabel}
                   </dt>
                   <dd className="mt-1 break-all font-mono text-sm leading-6 text-ink">
-                    05100-05160-01041120802-24
+                    {content.bank.account}
                   </dd>
                 </div>
                 <div>
                   <dt className="text-xs font-semibold uppercase tracking-wide text-ink/55">
-                    Code SWIFT
+                    {content.bank.swiftLabel}
                   </dt>
                   <dd className="mt-1 font-mono text-sm leading-6 text-ink">
-                    RAWBCDKI
+                    {content.bank.swift}
                   </dd>
                 </div>
                 <div>
                   <dt className="text-xs font-semibold uppercase tracking-wide text-ink/55">
-                    IBAN
+                    {content.bank.ibanLabel}
                   </dt>
                   <dd className="mt-1 text-sm leading-6 text-ink">
-                    Non communiqué
+                    {content.bank.iban}
                   </dd>
                 </div>
                 <div className="sm:col-span-2">
                   <dt className="text-xs font-semibold uppercase tracking-wide text-ink/55">
-                    Adresse de la banque
+                    {content.bank.bankAddressLabel}
                   </dt>
                   <dd className="mt-1 text-sm leading-6 text-ink">
-                    RAWBANK, agence de Mbujimayi
+                    {content.bank.bankAddress[0]}
                     <br />
-                    47, boulevard L.-D. Kabila, quartier Masanka, commune de
-                    Diulu
+                    {content.bank.bankAddress[1]}
                     <br />
-                    Tél. :{" "}
+                    {content.bank.bankPhoneLabel} :{" "}
                     <Link
-                      href="tel:+243817084602"
+                      href={`tel:${content.bank.bankPhoneHref}`}
                       className="text-blue underline underline-offset-4"
                     >
-                      +243 817 084 602
+                      {content.bank.bankPhone}
                     </Link>
                     <br />
-                    Fax : 33489240204/05
+                    {content.bank.faxLabel} : {content.bank.fax}
                   </dd>
                 </div>
                 <div className="sm:col-span-2">
                   <dt className="text-xs font-semibold uppercase tracking-wide text-ink/55">
-                    Adresse du titulaire
+                    {content.bank.holderAddressLabel}
                   </dt>
                   <dd className="mt-1 text-sm leading-6 text-ink">
-                    Nicodème Muambata, OFM
+                    {content.bank.holderAddress[0]}
                     <br />
-                    1, avenue de l’Évêque, Lukelenge
+                    {content.bank.holderAddress[1]}
                     <br />
-                    Mbujimayi, province du Kasaï-Oriental, République
-                    Démocratique du Congo
+                    {content.bank.holderAddress[2]}
                   </dd>
                 </div>
               </dl>

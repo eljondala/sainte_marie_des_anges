@@ -2,6 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { FaFacebookF, FaInstagram, FaYoutube } from "react-icons/fa";
 import { FaTiktok, FaWhatsapp, FaXTwitter } from "react-icons/fa6";
+import siteContent from "../../content/site.json";
+import { safeExternalHref, safeLocalAssetPath } from "../../lib/site-content";
 
 export default function SiteFooter() {
   return (
@@ -10,35 +12,42 @@ export default function SiteFooter() {
         <div>
           <div className="flex items-center gap-3">
             <Image
-              src="/logo-smardc-couleur.png"
+              src={safeLocalAssetPath(siteContent.brand.logo)}
               alt=""
               width={48}
               height={48}
               className="h-12 w-12 rounded-full bg-paper object-contain"
             />
-            <p className="font-serif text-lg leading-tight">Province Sainte Marie<br />des Anges · OFM RDC</p>
+            <p className="font-serif text-lg leading-tight">
+              {siteContent.footer.province}
+              <br />
+              {siteContent.footer.subtitle}
+            </p>
           </div>
           <p className="mt-5 max-w-sm text-sm leading-6 text-white/70">
-            Fraternité, simplicité et service, à la suite de saint François d’Assise.
+            {siteContent.footer.motto}
           </p>
         </div>
         <div>
-          <h2 className="font-serif text-lg text-[#ead7bd]">Curie provinciale</h2>
+          <h2 className="font-serif text-lg text-[#ead7bd]">{siteContent.footer.curiaTitle}</h2>
           <address className="mt-4 text-sm not-italic leading-6 text-white/75">
-            48 Avenue Dilunga<br />
-            Quartier Kansele, Commune de la Muya<br />
-            Mbujimayi, République Démocratique du Congo
+            {siteContent.footer.address.map((line) => (
+              <span key={line}>
+                {line}
+                <br />
+              </span>
+            ))}
           </address>
         </div>
         <div>
-          <h2 className="font-serif text-lg text-[#ead7bd]">Nous joindre</h2>
+          <h2 className="font-serif text-lg text-[#ead7bd]">{siteContent.footer.contactTitle}</h2>
           <div className="mt-4 flex flex-col items-start gap-3 text-sm text-white/75">
-            <Link href="mailto:ofmsmasepro@gmail.com" className="transition-colors hover:text-white">ofmsmasepro@gmail.com</Link>
-            <Link href="tel:+243895777619" className="transition-colors hover:text-white">+243 895 777 619</Link>
+            <Link href={`mailto:${siteContent.footer.email}`} className="transition-colors hover:text-white">{siteContent.footer.email}</Link>
+            <Link href={`tel:${siteContent.footer.phone.replace(/\s/g, "")}`} className="transition-colors hover:text-white">{siteContent.footer.phone}</Link>
           </div>
           <div aria-label="Réseaux sociaux" className="mt-5 flex items-center gap-4">
             <Link
-              href="https://web.facebook.com/?_rdc=1&_rdr#"
+              href={safeExternalHref(siteContent.footer.social.facebook)}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Facebook"
@@ -47,7 +56,7 @@ export default function SiteFooter() {
               <FaFacebookF size={20} aria-hidden="true" />
             </Link>
             <Link
-              href="https://www.instagram.com/?hl=fr#reactivated"
+              href={safeExternalHref(siteContent.footer.social.instagram)}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
@@ -56,7 +65,7 @@ export default function SiteFooter() {
               <FaInstagram size={22} aria-hidden="true" />
             </Link>
             <Link
-              href="https://youtube.com"
+              href={safeExternalHref(siteContent.footer.social.youtube)}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="YouTube"
@@ -65,7 +74,7 @@ export default function SiteFooter() {
               <FaYoutube size={22} aria-hidden="true" />
             </Link>
             <Link
-              href="https://www.tiktok.com/explore?lang=fr"
+              href={safeExternalHref(siteContent.footer.social.tiktok)}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="TikTok"
@@ -74,7 +83,7 @@ export default function SiteFooter() {
               <FaTiktok size={20} aria-hidden="true" />
             </Link>
             <Link
-              href="https://x.com/"
+              href={safeExternalHref(siteContent.footer.social.x)}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="X"
@@ -83,7 +92,7 @@ export default function SiteFooter() {
               <FaXTwitter size={20} aria-hidden="true" />
             </Link>
             <Link
-              href="https://wa.me/243895777619"
+              href={safeExternalHref(siteContent.footer.social.whatsapp)}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="WhatsApp"
@@ -93,17 +102,17 @@ export default function SiteFooter() {
             </Link>
           </div>
           <Link
-            href="https://www.smardc.org/"
+            href={safeExternalHref(siteContent.footer.social.website)}
             target="_blank"
             rel="noopener noreferrer"
             className="mt-6 inline-block text-sm text-white/75 underline decoration-white/30 underline-offset-4 transition-colors hover:text-white"
           >
-            Site officiel smardc.org
+            {siteContent.footer.websiteLabel}
           </Link>
         </div>
       </div>
       <div className="border-t border-white/15 px-5 py-4 text-center text-xs text-white/55">
-        Province Sainte Marie des Anges · Frères Mineurs en RDC
+        {siteContent.footer.copyright}
       </div>
     </footer>
   );

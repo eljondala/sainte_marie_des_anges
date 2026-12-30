@@ -2,21 +2,20 @@ import type { Metadata } from "next";
 import SiteHeader from "./components/site-header";
 import SiteFooter from "./components/site-footer";
 import "./globals.css";
+import siteContent from "../content/site.json";
 
 export const metadata: Metadata = {
-  title: "Province Sainte Marie des Anges | OFM RDC",
-  description:
-    "Site officiel de la Province Sainte Marie des Anges des Frères Mineurs en République Démocratique du Congo.",
+  title: siteContent.metadata.title,
+  description: siteContent.metadata.description,
   metadataBase: new URL("https://www.smardc.org"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Province Sainte Marie des Anges | OFM RDC",
-    description:
-      "Fraternité, simplicité et service, à la suite de saint François d’Assise.",
+    title: siteContent.metadata.title,
+    description: siteContent.metadata.motto,
     url: "https://www.smardc.org",
-    siteName: "Province Sainte Marie des Anges",
+    siteName: siteContent.brand.name,
     locale: "fr_CD",
     type: "website",
   },

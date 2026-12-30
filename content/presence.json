@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "title": "Présence | Province Sainte Marie des Anges",
+    "description": "Fraternités, paroisses et frères de la Province Sainte Marie des Anges des Frères Mineurs en RDC."
+  },
+  "page": {
+    "eyebrow": "Présence franciscaine",
+    "title": "Nos fraternités, nos paroisses et nos frères",
+    "description": "La Province Sainte Marie des Anges s’étend au service du peuple de Dieu, dans la prière, la vie fraternelle et l’annonce de l’Évangile. La présence de la Province se nourrit de la mission, de la formation et du témoignage de vie franciscain."
+  },
+  "statistics": [
+    {
+      "value": "22",
+      "label": "Fraternités",
+      "description": "Des communautés vivantes, présentes dans des diocèses et des contextes missionnaires variés."
+    },
+    {
+      "value": "13",
+      "label": "Paroisses",
+      "description": "Des lieux de célébration, de pastorale et de proximité avec les communautés chrétiennes."
+    },
+    {
+      "value": "135+",
+      "label": "Frères",
+      "description": "Un ensemble de frères engagés dans la vie fraternelle, la formation, la prière et le service."
+    }
+  ],
+  "fraternities": {
+    "eyebrow": "Présence de la vie fraternelle",
+    "title": "Les 22 fraternités",
+    "items": [
+      "Fraternité Sainte Élisabeth de Hongrie",
+      "Fraternité Saint François d’Assise (Lukelenge)",
+      "Fraternité Rivo Torto / Bena Cibwabwa",
+      "Fraternité Saint Bonaventure (Cibuyi)",
+      "Fraternité Fonte Colombo / Muya",
+      "Fraternité Sainte Claire / Ngandajika",
+      "Fraternité agro-pastorale / Muanzangudia",
+      "Fraternité / Paroisse Christ Roi (Kasansa)",
+      "Fraternité / Paroisse Saint André (Lukangu)",
+      "Fraternité / Paroisse Saint Thomas (Kabinda)",
+      "Fraternité Saint Antoine de Padoue (Mwene-Ditu)",
+      "Fraternité / Paroisse Saint Charles Lwanga (Mwene-Ditu)",
+      "Fraternité Sainte Marie des Anges (Kajangayi)",
+      "Fraternité Saint Damien (Kananga)",
+      "Fraternité interprovinciale Saint Maximilien Kolbe (Lemba)",
+      "Fraternité / Paroisse Saint Grégoire le Grand (Maison filiale de Maluku)",
+      "Fraternité / Paroisse Sainte Marie porte du Ciel (Maison filiale de Badara)",
+      "Fraternité Jacopone (Quartier Congo) – Procure",
+      "Fraternité interprovinciale Saint Jean XXIII (Kolwezi)",
+      "Fraternité Notre Dame de l’Espérance (Limal / Belgique)",
+      "Fraternité Santa Maria degli Angeli (Marano di Napoli / Italie)"
+    ]
+  },
+  "parishes": {
+    "eyebrow": "Mission pastorale",
+    "title": "Les 13 paroisses confiées",
+    "items": [
+      "Paroisse Christ Roi",
+      "Paroisse Saint André",
+      "Paroisse Saint Thomas",
+      "Paroisse Saint Charles Lwanga",
+      "Paroisse Saint Grégoire le Grand",
+      "Paroisse Sainte Marie porte du Ciel",
+      "Paroisse Saint Robert de Kansele",
+      "Paroisse Saint Victor",
+      "Paroisse Sainte Famille",
+      "Paroisse Sainte Albertine",
+      "Paroisse Saint Rémy",
+      "Paroisse Saint François d’Assise",
+      "Paroisse Saint Georges"
+    ]
+  },
+  "brothers": {
+    "eyebrow": "Vocation et mission",
+    "title": "Une Province animée par la fraternité",
+    "paragraphs": [
+      "Les frères de la Province Sainte Marie des Anges vivent leur vocation selon la spiritualité franciscaine : simplicité, conversion, service, écoute, joie et fraternité.",
+      "Ils sont engagés dans les paroisses, les communautés, les écoles, les œuvres sociales, les centres de formation et les missions de la Province, en répondant aux besoins du peuple de Dieu.",
+      "La présence vivante de la Province se concrétise dans le courage de la prière, l’engagement pastoral et le témoignage d’une vie entièrement consacrée à l’Évangile."
+    ],
+    "contact": "Contacter la Curie"
+  }
+}

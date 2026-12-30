@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "title": "Faire un don | Province Sainte Marie des Anges",
+    "description": "Soutenez la mission de la Province Sainte Marie des Anges et consultez les informations bancaires pour les dons."
+  },
+  "hero": {
+    "eyebrow": "Ensemble, servir",
+    "title": "Soutenir la mission de la Province",
+    "description": "Votre soutien contribue à la formation des jeunes frères, à l’éducation, aux soins de santé et aux initiatives au service des communautés."
+  },
+  "project": {
+    "eyebrow": "Soutien aux projets",
+    "title": "Informations pour les dons",
+    "numberLabel": "Numéro de projet :",
+    "number": "GSFM 28-26",
+    "formInstruction": "Pour ce projet, veuillez remplir le formulaire au format Word et l’envoyer par courriel à",
+    "email": "projects@franciscanmissions.org",
+    "contact": "Personne de contact : Fr. Nicodème Muambata, OFM",
+    "notice": "Aucun paiement en ligne n’est configuré sur ce site. Pour toute question concernant un don, veuillez contacter la Curie.",
+    "contactButton": "Contacter la Curie",
+    "contactButton": "Contacter la Curie"
+  },
+  "bank": {
+    "title": "Coordonnées bancaires",
+    "bankLabel": "Banque",
+    "bank": "RAWBANK (Agence de Mbujimayi)",
+    "holderLabel": "Titulaire du compte",
+    "holder": "FRÈRES MINEURS SAINTE MARIE DES ANGES",
+    "accountLabel": "Numéro de compte",
+    "account": "05100-05160-01041120802-24",
+    "swiftLabel": "Code SWIFT",
+    "swift": "RAWBCDKI",
+    "ibanLabel": "IBAN",
+    "iban": "Non communiqué",
+    "bankAddressLabel": "Adresse de la banque",
+    "bankAddress": [
+      "RAWBANK, agence de Mbujimayi",
+      "47, boulevard L.-D. Kabila, quartier Masanka, commune de Diulu"
+    ],
+    "bankPhoneLabel": "Tél.",
+    "bankPhone": "+243 817 084 602",
+    "bankPhoneHref": "+243817084602",
+    "faxLabel": "Fax",
+    "fax": "33489240204/05",
+    "holderAddressLabel": "Adresse du titulaire",
+    "holderAddress": [
+      "Nicodème Muambata, OFM",
+      "1, avenue de l’Évêque, Lukelenge",
+      "Mbujimayi, province du Kasaï-Oriental, République Démocratique du Congo"
+    ]
+  }
+}

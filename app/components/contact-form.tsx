@@ -2,7 +2,22 @@
 
 import type { FormEvent } from "react";
 
-export default function ContactForm() {
+type ContactFormLabels = {
+  name: string;
+  email: string;
+  subject: string;
+  message: string;
+  submit: string;
+  notice: string;
+};
+
+export default function ContactForm({
+  labels,
+  recipient,
+}: {
+  labels: ContactFormLabels;
+  recipient: string;
+}) {
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const formData = new FormData(event.currentTarget);
@@ -14,14 +29,14 @@ export default function ContactForm() {
       String(formData.get("message") ?? ""),
     ].join("\n");
 
-    window.location.href = `mailto:ofmsmasepro@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
+    window.location.href = `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
   }
 
   return (
     <form onSubmit={handleSubmit} className="mt-8 grid gap-5">
       <div className="grid gap-5 sm:grid-cols-2">
         <label className="grid gap-2 text-sm font-medium text-ink">
-          Nom complet
+          {labels.name}
           <input
             name="name"
             autoComplete="name"
@@ -30,7 +45,7 @@ export default function ContactForm() {
           />
         </label>
         <label className="grid gap-2 text-sm font-medium text-ink">
-          Adresse email
+          {labels.email}
           <input
             name="email"
             type="email"
@@ -41,7 +56,7 @@ export default function ContactForm() {
         </label>
       </div>
       <label className="grid gap-2 text-sm font-medium text-ink">
-        Objet
+        {labels.subject}
         <input
           name="subject"
           required
@@ -49,7 +64,7 @@ export default function ContactForm() {
         />
       </label>
       <label className="grid gap-2 text-sm font-medium text-ink">
-        Message
+        {labels.message}
         <textarea
           name="message"
           rows={5}
@@ -62,10 +77,10 @@ export default function ContactForm() {
           type="submit"
           className="min-h-12 rounded-sm bg-blue px-6 font-semibold text-white transition-colors hover:bg-blue-deep"
         >
-          Préparer le message
+          {labels.submit}
         </button>
         <p className="max-w-md text-xs leading-5 text-ink/60">
-          Votre application de messagerie s’ouvrira pour envoyer votre demande.
+          {labels.notice}
         </p>
       </div>
     </form>

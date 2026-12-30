@@ -3,191 +3,22 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import siteContent from "../../content/site.json";
+import { safeLocalAssetPath, safeNavigationHref } from "../../lib/site-content";
 
 type MenuLink = { label: string; href: string };
 type MenuGroup = { title: string; links: MenuLink[] };
-type NavItem = { label: string; columns: [MenuGroup[], MenuGroup[]] };
+type NavItem = {
+  label: string;
+  columns: { left: MenuGroup[]; right: MenuGroup[] };
+};
 
-const navigation: NavItem[] = [
-  {
-    label: "Province",
-    columns: [
-      [
-        {
-          title: "LA PROVINCE",
-          links: [
-            { label: "Présentation", href: "#a-propos" },
-            { label: "Notre histoire et notre mission", href: "#a-propos" },
-          ],
-        },
-        {
-          title: "VIE FRANCISCAINE",
-          links: [{ label: "Fraternités", href: "#presence" }],
-        },
-      ],
-      [
-        {
-          title: "NOTRE CHARISME",
-          links: [
-            { label: "La spiritualité franciscaine", href: "#vocations" },
-            { label: "Mission et évangélisation", href: "#projets" },
-          ],
-        },
-      ],
-    ],
-  },
-  {
-    label: "Présence",
-    columns: [
-      [
-        {
-          title: "OÙ NOUS SOMMES",
-          links: [
-            { label: "Nos fraternités", href: "#presence" },
-            { label: "Paroisses et diocèses", href: "#presence" },
-          ],
-        },
-      ],
-      [
-        {
-          title: "NOS ENGAGEMENTS",
-          links: [
-            { label: "Projets de la Province", href: "#projets" },
-            { label: "Œuvres et services", href: "#commissions" },
-          ],
-        },
-      ],
-    ],
-  },
-  {
-    label: "Curie",
-    columns: [
-      [
-        {
-          title: "GOUVERNEMENT PROVINCIAL",
-          links: [{ label: "Définitoire provincial", href: "#commissions" }],
-        },
-        {
-          title: "COMMISSION ET SECRÉTARIAT",
-          links: [
-            { label: "Commissions provinciales", href: "#commissions" },
-            { label: "Contacter la Curie", href: "#contact" },
-          ],
-        },
-      ],
-      [
-        {
-          title: "FORMATION",
-          links: [
-            { label: "Formation initiale et études", href: "#formation" },
-            { label: "Formation permanente", href: "#formation" },
-          ],
-        },
-      ],
-    ],
-  },
-  {
-    label: "Documents",
-    columns: [
-      [
-        {
-          title: "DOCUMENTS DE LA PROVINCE",
-          links: [
-            { label: "Livres des Frères et statuts", href: "#documents" },
-            { label: "Lettres circulaires et décrets", href: "#documents" },
-          ],
-        },
-        {
-          title: "PUBLICATIONS",
-          links: [
-            { label: "Ngumu Yetu", href: "#documents" },
-            { label: "Publications d’anniversaire", href: "#documents" },
-          ],
-        },
-      ],
-      [
-        {
-          title: "RESSOURCES FRANCISCAINES",
-          links: [{ label: "Publications franciscaines", href: "#documents" }],
-        },
-      ],
-    ],
-  },
-  {
-    label: "Actualités",
-    columns: [
-      [
-        {
-          title: "ACTUALITÉS DE LA PROVINCE",
-          links: [{ label: "Nouvelles et événements", href: "/actualites" }],
-        },
-        {
-          title: "COMMUNIQUÉS",
-          links: [{ label: "Communiqués provinciaux", href: "/actualites" }],
-        },
-      ],
-      [
-        {
-          title: "VIE DE LA PROVINCE",
-          links: [
-            { label: "Projets en cours", href: "#projets" },
-            { label: "Présence franciscaine", href: "#presence" },
-          ],
-        },
-      ],
-    ],
-  },
-  {
-    label: "Vocations",
-    columns: [
-      [
-        {
-          title: "DISCERNER SA VOCATION",
-          links: [
-            { label: "Le charisme franciscain", href: "#vocations" },
-            { label: "Le parcours vocationnel", href: "#vocations" },
-          ],
-        },
-      ],
-      [
-        {
-          title: "PRENDRE CONTACT",
-          links: [
-            { label: "Contacter la Province", href: "#contact" },
-            { label: "Formation franciscaine", href: "#formation" },
-          ],
-        },
-      ],
-    ],
-  },
-  {
-    label: "Dons",
-    columns: [
-      [
-        {
-          title: "SOUTENIR LA MISSION",
-          links: [
-            { label: "Soutenir la Province", href: "/dons" },
-            { label: "Faire un don", href: "/dons" },
-          ],
-        },
-      ],
-      [
-        {
-          title: "EN SAVOIR PLUS",
-          links: [
-            { label: "Nos projets", href: "#projets" },
-            { label: "Contacter la Curie", href: "#contact" },
-          ],
-        },
-      ],
-    ],
-  },
-];
+const navigation: NavItem[] = siteContent.navigation;
 
 export default function SiteHeader() {
   const [activeMenu, setActiveMenu] = useState<string | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const activeNavigation = navigation.find((item) => item.label === activeMenu);
 
   function closeMenus() {
     setActiveMenu(null);
@@ -204,7 +35,7 @@ export default function SiteHeader() {
       <div className="hidden border-b border-[#b58a58]/20 bg-[#f4eddf] md:block">
         <div className="mx-auto flex max-w-7xl justify-end px-5 py-2 sm:px-8 lg:px-10">
           <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-burgundy/75">
-            Province des Frères Mineurs · RDC
+            {siteContent.brand.topline}
           </p>
         </div>
       </div>
@@ -212,21 +43,21 @@ export default function SiteHeader() {
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-5 px-5 py-3 sm:px-8 lg:px-10">
         <Link
           href="/#accueil"
-          aria-label="Province Sainte Marie des Anges, accueil"
+          aria-label={`${siteContent.brand.name} ${siteContent.brand.subtitle}, accueil`}
           className="flex min-w-0 items-center gap-3"
           onClick={closeMenus}
         >
           <Image
-            src="/logo-smardc-couleur.png"
-            alt="Logo couleur de la Province Sainte Marie des Anges"
+            src={safeLocalAssetPath(siteContent.brand.logo)}
+            alt={siteContent.brand.logoAlt}
             width={58}
             height={58}
             priority
             className="h-12 w-12 shrink-0 rounded-full bg-white object-contain sm:h-14 sm:w-14"
           />
           <span className="max-w-44 font-serif text-sm leading-tight text-burgundy sm:max-w-none sm:text-base">
-            Province Sainte Marie
-            <span className="block text-xs text-ink/70 sm:text-sm">des Anges · OFM RDC</span>
+            {siteContent.brand.name}
+            <span className="block text-xs text-ink/70 sm:text-sm">{siteContent.brand.subtitle}</span>
           </span>
         </Link>
 
@@ -252,7 +83,7 @@ export default function SiteHeader() {
             onClick={closeMenus}
             className="ml-2 rounded-sm bg-blue px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-white transition-colors hover:bg-blue-deep"
           >
-            Contacts
+            {siteContent.brand.contactButton}
           </Link>
         </nav>
 
@@ -299,38 +130,39 @@ export default function SiteHeader() {
               </button>
             </div>
             <div className="mt-4 grid grid-cols-2 divide-x divide-ink/35">
-              {navigation
-                .find((item) => item.label === activeMenu)
-                ?.columns.map((groups, index) => (
-                  <div
-                    key={index}
-                    className={index === 0 ? "pr-6 lg:pr-8" : "pl-6 lg:pl-8"}
-                  >
-                    {groups.map((group) => (
-                      <div key={group.title} className="mb-6 last:mb-0">
-                        <h2 className="border-b border-[#b58a58]/40 pb-3 font-serif text-xl uppercase leading-snug text-burgundy sm:text-2xl">
-                          {group.title}
-                        </h2>
-                        <ul>
-                          {group.links.map((link) => (
-                            <li
-                              key={link.label}
-                              className="border-b border-[#b58a58]/30 last:border-b-0"
-                            >
-                              <Link
-                                href={link.href}
-                                onClick={closeMenus}
-                                className="block py-4 font-serif text-lg uppercase leading-relaxed text-burgundy transition-colors hover:text-[#b7833e] sm:text-xl"
+              {activeNavigation &&
+                [activeNavigation.columns.left, activeNavigation.columns.right].map(
+                  (groups, index) => (
+                    <div
+                      key={index}
+                      className={index === 0 ? "pr-6 lg:pr-8" : "pl-6 lg:pl-8"}
+                    >
+                      {groups.map((group) => (
+                        <div key={group.title} className="mb-6 last:mb-0">
+                          <h2 className="border-b border-[#b58a58]/40 pb-3 font-serif text-xl uppercase leading-snug text-burgundy sm:text-2xl">
+                            {group.title}
+                          </h2>
+                          <ul>
+                            {group.links.map((link) => (
+                              <li
+                                key={link.label}
+                                className="border-b border-[#b58a58]/30 last:border-b-0"
                               >
-                                {link.label}
-                              </Link>
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-                    ))}
-                  </div>
-                ))}
+                                <Link
+                                  href={safeNavigationHref(link.href)}
+                                  onClick={closeMenus}
+                                  className="block py-4 font-serif text-lg uppercase leading-relaxed text-burgundy transition-colors hover:text-[#b7833e] sm:text-xl"
+                                >
+                                  {link.label}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      ))}
+                    </div>
+                  ),
+                )}
             </div>
           </div>
         </section>
@@ -358,11 +190,12 @@ export default function SiteHeader() {
                 {activeMenu === item.label && (
                   <div className="grid gap-1 pb-3 pl-3">
                     {item.columns
-                      .flatMap((column) => column.flatMap((group) => group.links))
+                      .left.concat(item.columns.right)
+                      .flatMap((group) => group.links)
                       .map((link) => (
                         <Link
                           key={`${item.label}-${link.label}`}
-                          href={link.href}
+                          href={safeNavigationHref(link.href)}
                           onClick={closeMenus}
                           className="py-2 text-sm text-ink/80"
                         >
@@ -380,7 +213,7 @@ export default function SiteHeader() {
               onClick={closeMenus}
               className="rounded-sm bg-blue px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-white"
             >
-              Contacts
+              {siteContent.brand.contactButton}
             </Link>
           </div>
         </div>
