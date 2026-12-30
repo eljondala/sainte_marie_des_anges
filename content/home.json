@@ -1,0 +1,117 @@
+{
+  "hero": {
+    "eyebrow": "Frères Mineurs · République Démocratique du Congo",
+    "title": "Province Sainte Marie des Anges",
+    "body": "Paix et Joie ! Bienvenue sur le site officiel de la Province Sainte Marie des Anges des Frères Mineurs en République Démocratique du Congo. Nous vivons et témoignons de l’Évangile dans la fraternité, la simplicité et le service, à la suite de saint François d’Assise.",
+    "discover": "Découvrir la Province",
+    "contact": "Contacter la Curie"
+  },
+  "about": {
+    "eyebrow": "Qui sommes-nous ?",
+    "title": "Une présence fraternelle, au cœur du Congo",
+    "paragraphs": [
+      "La Province Sainte Marie des Anges est issue de la restructuration de la Province Saint Benoît l’Africain. Elle a été érigée canoniquement le 16 février 2015 par le Ministre général Michael Antony Perry. Elle poursuit sa mission franciscaine et pastorale, portée par des frères engagés dans la vie fraternelle et le service du peuple de Dieu.",
+      "La spiritualité franciscaine invite à vivre l’Évangile dans la simplicité, la fraternité, la paix et le respect de toute la création."
+    ]
+  },
+  "presence": {
+    "eyebrow": "Où nous sommes",
+    "title": "Des fraternités au service des communautés",
+    "description": "La Province compte 22 fraternités réparties dans divers diocèses en République Démocratique du Congo et à l’étranger, ainsi que 13 paroisses confiées aux Frères Mineurs.",
+    "fraternitiesDescription": "Chaque fraternité est un lieu de prière, de vie communautaire et de mission. Cliquez sur le nombre pour consulter les noms communiqués.",
+    "parishesDescription": "Ces lieux de célébration, d’évangélisation et de proximité accompagnent le peuple de Dieu. Cliquez sur le nombre pour consulter les paroisses déjà communiquées.",
+    "fraternitiesListTitle": "Liste des fraternités",
+    "fraternitiesListDescription": "Voici les 21 noms transmis. Le 22e nom annoncé reste à confirmer auprès de la Curie provinciale.",
+    "parishesListTitle": "Paroisses confiées aux Frères Mineurs",
+    "parishesListDescription": "Voici les 13 paroisses dont les noms ont été communiqués."
+  },
+  "provincialMessage": {
+    "eyebrow": "Message du Ministre provincial",
+    "title": "Message à venir",
+    "body": "Le message officiel du Ministre provincial n’est pas encore disponible. Il sera publié ici dès qu’il aura été transmis par la Curie provinciale."
+  },
+  "vocation": {
+    "eyebrow": "Cheminer dans la vocation",
+    "title": "Vocations franciscaines",
+    "body": "Les jeunes en discernement sont invités à prendre contact avec la Province pour s’informer sur la vie fraternelle et le parcours de formation.",
+    "contact": "Écrire au secrétariat",
+    "subject": "Information sur les vocations"
+  },
+  "formation": {
+    "eyebrow": "Formation",
+    "title": "Grandir dans la vie franciscaine",
+    "description": "Le parcours de formation franciscaine comprend l’aspirandat, le postulat, le noviciat et le scolasticat.",
+    "stages": [
+      { "step": "Aspirandat", "label": "ÉTAPE PRÉPARATOIRE" },
+      { "step": "Postulat", "label": "ÉTAPE 01" },
+      { "step": "Noviciat", "label": "ÉTAPE 02" },
+      { "step": "Scolasticat", "label": "ÉTAPE 03" }
+    ],
+    "preparatoryLabel": "ÉTAPE PRÉPARATOIRE"
+  },
+  "commissions": {
+    "eyebrow": "Curie et organisation",
+    "title": "Définitoire provincial",
+    "description": "Les commissions provinciales accompagnent les frères et les œuvres dans leurs missions respectives.",
+    "listTitle": "Commission et secrétariat",
+    "items": [
+      { "number": "01", "title": "Secrétariat provincial", "description": "Coordination et accompagnement de la vie de la Province." },
+      { "number": "02", "title": "Secrétariat pour la formation et les études", "description": "Accompagnement de la formation initiale et permanente des frères." },
+      { "number": "03", "title": "Secrétariat pour la mission et l’évangélisation", "description": "Animation de la mission pastorale et de l’annonce de l’Évangile." },
+      { "number": "04", "title": "Commission Justice, Paix et Intégrité de la Création (JPIC)", "description": "Engagement pour la paix, la justice et le respect de la création." },
+      { "number": "05", "title": "Commission de la protection des mineurs et des personnes vulnérables", "description": "Engagement provincial pour la protection des mineurs et des personnes vulnérables." },
+      { "number": "06", "title": "Économat provincial", "description": "Gestion et accompagnement des ressources de la Province." },
+      { "number": "07", "title": "Bureau provincial de développement", "description": "Coordination des initiatives de développement de la Province." },
+      { "number": "08", "title": "Ferme agro-pastorale de Muanzangudia", "description": "Œuvre agro-pastorale de la Province à Muanzangudia." },
+      { "number": "09", "title": "Conseillerie des écoles franciscaines", "description": "Coordination des engagements éducatifs franciscains." },
+      { "number": "10", "title": "Centre hospitalier Rieti", "description": "Œuvre de santé de la Province." },
+      { "number": "11", "title": "Commission de la FaFra", "description": "Commission provinciale de la FaFra." },
+      { "number": "12", "title": "Commission de la communication", "description": "Communication et diffusion des informations provinciales." },
+      { "number": "13", "title": "Commission Pro Monialibus", "description": "Accompagnement des moniales et de la vie contemplative." }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Projets",
+    "title": "Agir au service des communautés",
+    "description": "La Province porte des initiatives pour répondre aux besoins pastoraux et sociaux.",
+    "items": [
+      { "title": "Construction", "description": "Informations détaillées à publier après validation par la Curie provinciale." },
+      { "title": "Formation", "description": "Informations détaillées à publier après validation par la Curie provinciale." },
+      { "title": "Initiatives pastorales et sociales", "description": "Informations détaillées à publier après validation par la Curie provinciale." }
+    ]
+  },
+  "documents": {
+    "eyebrow": "Ressources",
+    "title": "Documents officiels",
+    "description": "Les documents officiels seront mis à disposition après validation et transmission des fichiers par la Curie provinciale.",
+    "contact": "Demander un document au secrétariat"
+  },
+  "news": {
+    "eyebrow": "Nouvelles de la Province",
+    "title": "Actualités",
+    "description": "Communiqués officiels, messages du Ministre provincial et du Définitoire, ordinations, retraites, assemblées et événements franciscains.",
+    "emptyTitle": "Les nouvelles seront publiées ici",
+    "emptyDescription": "Aucun communiqué daté n’a été transmis pour publication. Pour éviter de diffuser des informations non vérifiées, cette rubrique sera alimentée à réception des nouvelles officielles de la Curie."
+  },
+  "donation": {
+    "eyebrow": "Ensemble, servir",
+    "title": "Soutenir la mission de la Province",
+    "description": "Votre soutien contribue à la formation des jeunes frères, à l’éducation, aux soins de santé et aux initiatives au service des communautés.",
+    "button": "Découvrir comment soutenir la Province"
+  },
+  "contact": {
+    "eyebrow": "Nous écrire",
+    "title": "Curie provinciale",
+    "servicesTitle": "Services numériques",
+    "servicesDescription": "L’annuaire des frères et des maisons, les formulaires en ligne et les téléchargements seront activés lorsque leurs contenus officiels seront disponibles.",
+    "formTitle": "Formulaire de contact",
+    "form": {
+      "name": "Nom complet",
+      "email": "Adresse email",
+      "subject": "Objet",
+      "message": "Message",
+      "submit": "Préparer le message",
+      "notice": "Votre application de messagerie s’ouvrira pour envoyer votre demande."
+    }
+  }
+}
